@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ورشة بناء وصيانة السفن — Ndiago Shipyards</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="images/logo.png" alt="Logo" class="logo">
+      <h1 data-i18n="title">ورشة بناء وصيانة السفن</h1>
+      <p class="tagline" data-i18n="tagline">خبرة واحترافية في بناء السفن وصيانتها</p>
+    </div>
+
+    <div class="controls">
+      <select id="langSelect" aria-label="Language select">
+        <option value="ar">العربية</option>
+        <option value="fr">Français</option>
+        <option value="en">English</option>
+        <option value="es">Español</option>
+      </select>
+      <button id="contactBtn" class="btn" data-i18n="contact">اتصل بنا</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h2 data-i18n="hero_h">بناء السفن — إصلاحها — صيانتها</h2>
+        <p data-i18n="hero_p">مشروع وطني لتقديم خدمات متكاملة لبناء وصيانة السفن بالمواصفات الدولية.</p>
+        <a href="#contact" class="btn" data-i18n="get_quote">اطلب عرضًا</a>
+      </div>
+      <div class="hero-image">
+        <!-- استبدل الصور بالصور الفعلية للمشاريع -->
+        <img src="images/ship-under-construction-1.jpg" alt="سفينة قيد الإنشاء">
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h3 data-i18n="services_h">خدماتنا</h3>
+      <div class="cards">
+        <article class="card">
+          <h4 data-i18n="s1_h">بناء سفن جديدة</h4>
+          <p data-i18n="s1_p">تصميم وتصنيع سفن ركاب وشحن وصيد بمواصفات متقدمة.</p>
+        </article>
+        <article class="card">
+          <h4 data-i18n="s2_h">صيانة وإصلاح</h4>
+          <p data-i18n="s2_p">صيانة محركات، هياكل، أنظمة كهربائية وأنظمة ملاحة.</p>
+        </article>
+        <article class="card">
+          <h4 data-i18n="s3_h">خدمات تركيب وتجهيز</h4>
+          <p data-i18n="s3_p">تجهيزات السلامة، نظام اتصالات، وأنظمة تحميل/تفريغ.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <h3 data-i18n="gallery_h">صور من الورشة</h3>
+      <div class="gallery-grid">
+        <img src="images/ship-under-construction-1.jpg" alt="سفينة قيد الإنشاء">
+        <img src="images/ship-under-construction-2.jpg" alt="سفينة قيد الإنشاء">
+        <img src="images/ship-under-construction-3.jpg" alt="سفينة قيد الإنشاء">
+      </div>
+    </section>
+
+    <section id="port" class="section">
+      <h3 data-i18n="port_h">ميناء انجاكو — Ndiago Port</h3>
+      <div class="port-area">
+        <div class="port-photo">
+          <!-- ضع صورة ميناء انجاكو في المسار images/port-ndiago.jpg -->
+          <img src="images/port-ndiago.jpg" alt="ميناء انجاكو">
+        </div>
+        <div class="port-map">
+          <!-- الخانة التالية قابلة للتعديل بوضع رابط تضمين Google Maps الفعلي -->
+          <iframe
+            id="portMap"
+            src="about:blank"
+            loading="lazy"
+            title="خريطة ميناء انجاكو"
+            ></iframe>
+
+          <p class="small" data-i18n="port_note">
+            يمكنك استبدال إطار الخريطة بعنوان التضمين (embed) من خرائط Google.
+          </p>
+        </div>
+      </div>
+      <p class="small" style="margin-top:.5rem;">
+        للمزيد من معلومات الميناء راجع الموقع الرسمي وإعلاناته. :contentReference[oaicite:1]{index=1}
+      </p>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <h3 data-i18n="contact_h">اترك معلوماتك — جذاذة الزبناء</h3>
+
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="row">
+          <label for="name" data-i18n="label_name">الاسم الكامل</label>
+          <input id="name" name="name" required>
+        </div>
+
+        <div class="row">
+          <label for="phone" data-i18n="label_phone">الهاتف / واتساب</label>
+          <input id="phone" name="phone" required>
+        </div>
+
+        <div class="row">
+          <label for="email" data-i18n="label_email">البريد الإلكتروني</label>
+          <input id="email" name="email" type="email">
+        </div>
+
+        <div class="row">
+          <label for="service" data-i18n="label_service">الخدمة المطلوبة</label>
+          <select id="service" name="service">
+            <option value="construction" data-i18n="opt_construction">بناء سفينة</option>
+            <option value="repair" data-i18n="opt_repair">صيانة / إصلاح</option>
+            <option value="equipment" data-i18n="opt_equipment">تجهيزات</option>
+            <option value="other" data-i18n="opt_other">أخرى</option>
+          </select>
+        </div>
+
+        <div class="row">
+          <label for="message" data-i18n="label_message">ملاحظات / وصف المشروع</label>
+          <textarea id="message" name="message" rows="4"></textarea>
+        </div>
+
+        <div class="row">
+          <label for="attachment" data-i18n="label_attach">إرفاق ملف (مخططات/صور)</label>
+          <input id="attachment" name="attachment" type="file" accept="image/*,.pdf">
+        </div>
+
+        <div class="row actions">
+          <button type="submit" class="btn" data-i18n="submit">أرسل</button>
+          <button type="reset" class="btn secondary" data-i18n="reset">إعادة</button>
+        </div>
+
+        <p id="formMsg" class="form-msg" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Ndiago Shipyards — كل الحقوق محفوظة</p>
+    <p class="small">هاتف/واتساب: <a href="tel:+22200000000">+222 0000 0000</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
