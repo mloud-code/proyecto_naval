@@ -10,6 +10,25 @@
   --radius: 12px;
   --gap: 1rem;
 }
+.logo {
+  width: 150px; /* حجم الشعار */
+  animation: pulse 3s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
 
 *{box-sizing:border-box}
 html,body{height:100%;margin:0;font-family: "Segoe UI", Tahoma, Arial, sans-serif;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased}
@@ -26,7 +45,7 @@ img{max-width:100%;height:auto;display:block}
   color:#fff;
 }
 .brand{display:flex;align-items:center;gap:1rem}
-.logo{width:64px;height:64px;object-fit:contain;border-radius:8px;background:#fff;padding:6px}
+.logo{width: 130px;px;height: 130px;px;object-fit:contain;border-radius:8px;background:#fff;padding:6px}
 .controls{display:flex;align-items:center;gap:.5rem}
 .controls select, .controls .btn{padding:.45rem .7rem;border-radius:8px;border:0;cursor:pointer}
 .controls select{background:#fff}
@@ -73,4 +92,114 @@ img{max-width:100%;height:auto;display:block}
   .hero{flex-direction:column}
   .site-header{flex-direction:column;align-items:flex-start}
   .controls{width:100%;justify-content:space-between}
+}
+
+
+/* شاشة الترحيب */
+#welcome {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #0077be, #00bfff, #1e90ff);
+  background-size: 400% 400%;
+  animation: waves 8s ease infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+/* حركة خلفية البحر */
+@keyframes waves {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* مربع الشعار */
+.logo-square {
+  width: 220px;
+  height: 220px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px; /* زوايا ناعمة */
+  box-shadow: 0 25px 35px rgba(0, 0, 0, 0.3); /* ظل ثلاثي الأبعاد */
+  animation: greet 2.5s ease-in-out forwards;
+  transform-style: preserve-3d;
+}
+
+/* صورة الشعار داخل المربع */
+.welcome-logo {
+  width: 120px;
+}
+
+/* حركة التحية */
+@keyframes greet {
+  0% { transform: scale(0) rotateX(30deg); opacity: 0; }
+  40% { transform: scale(1.2) rotateX(0deg); opacity: 1; }
+  70% { transform: scale(0.9) rotateX(0deg); }
+  100% { transform: scale(1) rotateX(0deg); opacity: 1; }
+}
+
+/* تطبيق على جميع الصور داخل الموقع */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+
+  /* ظل */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+
+  /* حواف نصف دائرية أعلى وأسفل */
+  border-radius: 5% / 5%;
+  
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+/* تأثير عند المرور بالماوس */
+img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+.social-links {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+}
+
+.social-links a {
+  font-size: 1.8rem;
+  color: #fff;
+  background: #0077b5; /* افتراضي للينكدإن */
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+
+.social-links a:nth-child(2) {
+  background: #000; /* X */
+}
+
+.social-links a:nth-child(3) {
+  background: #1877f2; /* فيسبوك */
+}
+
+.social-links a:hover {
+  transform: scale(1.2);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
 }

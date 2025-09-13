@@ -6,7 +6,7 @@
 
 const translations = {
   ar: {
-    title: "ورشة بناء وصيانة السفن",
+    title: "حوض مولي لإصلاح السفن",
     tagline: "خبرة واحترافية في بناء السفن وصيانتها",
     contact: "اتصل بنا",
     hero_h: "بناء السفن — إصلاحها — صيانتها",
@@ -21,8 +21,8 @@ const translations = {
     s3_p: "تجهيزات السلامة، نظام اتصالات، وأنظمة تحميل/تفريغ.",
     gallery_h: "صور من الورشة",
     port_h: "ميناء انجاكو — Ndiago Port",
-    port_note: "يمكنك استبدال إطار الخريطة بعنوان التضمين (embed) من خرائط Google.",
-    contact_h: "اترك معلوماتك — جذاذة الزبناء",
+    port_note: "",
+    contact_h: "اترك معلوماتك — اتصل بنا",
     label_name: "الاسم الكامل",
     label_phone: "الهاتف / واتساب",
     label_email: "البريد الإلكتروني",
@@ -68,7 +68,7 @@ const translations = {
     reset: "Reset"
   },
   fr: {
-    title: "Atelier de Construction & Réparation Navale",
+    title: "Chantier Naval de Mouly",
     tagline: "Expertise en construction et maintenance navale",
     contact: "Contact",
     hero_h: "Construire — Réparer — Entretenir",
@@ -203,3 +203,9 @@ document.addEventListener('DOMContentLoaded', () => {
     form.reset();
   });
 });
+
+// إخفاء شاشة الترحيب بعد 4 ثوانٍ
+setTimeout(() => {
+  document.getElementById("welcome").style.display = "none";
+  document.getElementById("content").style.display = "block";
+}, 2500);

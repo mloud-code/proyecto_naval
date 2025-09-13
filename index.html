@@ -3,16 +3,24 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>ورشة بناء وصيانة السفن — Ndiago Shipyards</title>
+  <title>حوض مولي لإصلاح السفن — Chantier Naval de Mouly</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
     <div class="brand">
-      <img src="images/logo.png" alt="Logo" class="logo">
-      <h1 data-i18n="title">ورشة بناء وصيانة السفن</h1>
+      <img src="logo.png" alt="Logo" class="logo">
+      <h1 data-i18n="title">حوض مولي لإصلاح السفن</h1>
       <p class="tagline" data-i18n="tagline">خبرة واحترافية في بناء السفن وصيانتها</p>
     </div>
+<!-- شاشة الترحيب -->
+<div id="welcome">
+  <div class="logo-square">
+    <img src="logo.png" alt="شعار الموقع" class="welcome-logo">
+  </div>
+</div>
+
+
 
     <div class="controls">
       <select id="langSelect" aria-label="Language select">
@@ -34,7 +42,7 @@
       </div>
       <div class="hero-image">
         <!-- استبدل الصور بالصور الفعلية للمشاريع -->
-        <img src="images/ship-under-construction-1.jpg" alt="سفينة قيد الإنشاء">
+        <img src="IMG-20250913-WA0049.jpg" alt="سفينة قيد الإنشاء">
       </div>
     </section>
 
@@ -59,9 +67,9 @@
     <section id="gallery" class="section">
       <h3 data-i18n="gallery_h">صور من الورشة</h3>
       <div class="gallery-grid">
-        <img src="images/ship-under-construction-1.jpg" alt="سفينة قيد الإنشاء">
-        <img src="images/ship-under-construction-2.jpg" alt="سفينة قيد الإنشاء">
-        <img src="images/ship-under-construction-3.jpg" alt="سفينة قيد الإنشاء">
+        <img src="IMG-20250913-WA0025.jpg" alt="سفينة قيد الإنشاء">
+        <img src="IMG-20250913-WA0035.jpg" alt="سفينة قيد الإنشاء">
+        <img src="IMG-20250913-WA0050.jpg" alt="سفينة قيد الإنشاء">
       </div>
     </section>
 
@@ -70,29 +78,29 @@
       <div class="port-area">
         <div class="port-photo">
           <!-- ضع صورة ميناء انجاكو في المسار images/port-ndiago.jpg -->
-          <img src="images/port-ndiago.jpg" alt="ميناء انجاكو">
+          <img src="IMG-20250913-WA0051.jpg" alt="ميناء انجاكو">
         </div>
         <div class="port-map">
           <!-- الخانة التالية قابلة للتعديل بوضع رابط تضمين Google Maps الفعلي -->
           <iframe
             id="portMap"
-            src="about:blank"
+            src="https://maps.app.goo.gl/LzsxuvTk4A6S89FW6?g_st=iw"
             loading="lazy"
             title="خريطة ميناء انجاكو"
             ></iframe>
 
           <p class="small" data-i18n="port_note">
-            يمكنك استبدال إطار الخريطة بعنوان التضمين (embed) من خرائط Google.
+        
           </p>
         </div>
       </div>
       <p class="small" style="margin-top:.5rem;">
-        للمزيد من معلومات الميناء راجع الموقع الرسمي وإعلاناته. :contentReference[oaicite:1]{index=1}
+        
       </p>
     </section>
 
     <section id="contact" class="section contact-section">
-      <h3 data-i18n="contact_h">اترك معلوماتك — جذاذة الزبناء</h3>
+      <h3 data-i18n="contact_h">اترك معلوماتك — اتصل بنا</h3>
 
       <form id="contactForm" class="contact-form" novalidate>
         <div class="row">
@@ -141,9 +149,24 @@
   </main>
 
   <footer class="site-footer">
-    <p>&copy; <span id="year"></span> Ndiago Shipyards — كل الحقوق محفوظة</p>
-    <p class="small">هاتف/واتساب: <a href="tel:+22200000000">+222 0000 0000</a></p>
-  </footer>
+  <p>&copy; <span id="year"></span> Chantier Naval de Mouly — كل الحقوق محفوظة</p>
+  <p class="small">هاتف/واتساب: <a href="tel:+22200000000">+222 0000 0000</a></p>
+
+  <!-- روابط مواقع التواصل -->
+  <div class="social-links">
+    <a href="https://www.linkedin.com" target="_blank" aria-label="LinkedIn">
+      <img src="link_logo.jpg" alt="LinkedIn Logo">
+    </a>
+    <a href="https://twitter.com" target="_blank" aria-label="X">
+      <img src="x_logo.jpg" alt="X Logo">
+    </a>
+    <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+      <img src="fb_logo.jpg" alt="Facebook Logo">
+    </a>
+  </div>
+</footer>
+
+
 
   <script src="script.js"></script>
 </body>
